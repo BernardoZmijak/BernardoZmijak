@@ -24,7 +24,7 @@
 ![Python](https://skillicons.dev/icons?i=python)
 ![Java](https://skillicons.dev/icons?i=java)
 ![Go](https://skillicons.dev/icons?i=go)
-![C](https://skillicons.dev/icons?i=c)
+![C++](https://skillicons.dev/icons?i=cpp)
 
 ### 🌐 Web Development
 ![HTML5 GIF](https://skillicons.dev/icons?i=html)
