@@ -14,9 +14,12 @@
 📫 Reach me at **bzmijak@fi.uba.ar**
 
 ## ⚒️ Some Projects
+> [**🐔 Stardew Valley Remake**](https://github.com/FIUBA-return-0/tp-grupal-taller-g10)
+ 
 > [**🕹️ CPU Defender**](https://github.com/paradigmas-tb025-essaya/tp1-2026c1-cpu-defender#tp1-tower-defense-simplificado)
 
 > [**📖 The Overworld Academy**](https://github.com/FIUBA-return-0/the-overworld-academy?tab=readme-ov-file)
+
 
 ## 🛠️ Technologies and Tools
 
