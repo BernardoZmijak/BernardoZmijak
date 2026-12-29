@@ -34,6 +34,7 @@
 ![CSS3 GIF](https://skillicons.dev/icons?i=css)
 ![JavaScript GIF](https://skillicons.dev/icons?i=javascript)
 ![SCSS](https://skillicons.dev/icons?i=scss)
+![React](https://skillicons.dev/icons?i=react)
 
 ### 📦 Other Tools
 ![SQL GIF](https://skillicons.dev/icons?i=postgresql)
